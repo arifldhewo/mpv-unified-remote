@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout onLaunch="launch" onVolumeUp="volume_up" onVolumeDown="volume_down" onResume="play_pause" onPause="play_pause" color="#691F9E">
+  <grid>
+    <row>
+      <label id="info" text="[Not Playing]" textAlign="center" />
+    </row>
+    <row>
+      <button icon="vup" ontap="volume_up" />
+      <button icon="vmute" ontap="volume_mute" />
+      <button icon="vdown" ontap="volume_down" />
+    </row>
+    <row>
+      <button icon="previous" ontap="chapter_previous" />
+      <button icon="next" ontap="chapter_next" />
+    </row>
+    <row>
+      <button icon="left" ontap="seek_backward" />
+      <button icon="fullscreen" ontap="fullscreen" />
+      <button icon="right" ontap="seek_forward" />
+    </row>
+    <row>
+      <button icon="arrowdown" ontap="seek_backward_min" />
+      <button icon="arrowup" ontap="seek_forward_min" />
+    </row>
+    <row>
+      <button icon="stop" ontap="stop" />
+      <button icon="playpause" ontap="play_pause" />
+    </row>
+  </grid>
+</layout>
