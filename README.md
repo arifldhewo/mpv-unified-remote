@@ -57,4 +57,4 @@ customized `input.conf`, adjust the keys in `remote.lua` accordingly.
 
 ## License
 
-MIT
+AGPL-3.0
