@@ -4,7 +4,7 @@ Custom remote for [Unified Remote](https://www.unifiedremote.com/) to control th
 
 ## Features
 
-- **Chapter navigation** — previous / next chapter
+- **Playlist navigation** — previous / next file
 - **Seek** — arrow buttons seek backward/forward 5 s, and 1 minute
 - **Volume** — up / down / mute
 - **Playback** — play/pause, stop, fullscreen
@@ -14,8 +14,8 @@ Custom remote for [Unified Remote](https://www.unifiedremote.com/) to control th
 
 | Button        | Action                | mpv key | mpv default binding        |
 |---------------|-----------------------|---------|----------------------------|
-| previous      | `chapter_previous`    | `PgDn`  | `add chapter -1`           |
-| next          | `chapter_next`        | `PgUp`  | `add chapter 1`            |
+| previous      | `previous`            | `Shift+,` | `playlist-prev`          |
+| next          | `next`                | `Shift+.` | `playlist-next`          |
 | left          | `seek_backward`       | `Left`  | `seek -5`                  |
 | right         | `seek_forward`        | `Right` | `seek 5`                   |
 | arrowdown     | `seek_backward_min`   | `Down`  | `seek -60`                 |

@@ -52,16 +52,16 @@ actions.launch = function ()
 	end
 end
 
---@help Next chapter
-actions.chapter_next = function ()
+--@help Next file
+actions.next = function ()
 	actions.switch();
-	keyboard.stroke("pgup");
+	keyboard.stroke("shift", "oem_period");
 end
 
---@help Previous chapter
-actions.chapter_previous = function ()
+--@help Previous file
+actions.previous = function ()
 	actions.switch();
-	keyboard.stroke("pgdown");
+	keyboard.stroke("shift", "oem_comma");
 end
 
 --@help Seek forward

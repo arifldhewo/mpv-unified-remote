@@ -10,8 +10,8 @@
       <button icon="vdown" ontap="volume_down" />
     </row>
     <row>
-      <button icon="previous" ontap="chapter_previous" />
-      <button icon="next" ontap="chapter_next" />
+      <button icon="previous" ontap="previous" />
+      <button icon="next" ontap="next" />
     </row>
     <row>
       <button icon="left" ontap="seek_backward" />
