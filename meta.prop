@@ -1,0 +1,5 @@
+meta.name: mpv
+meta.author: Custom
+meta.description: mpv media player remote control.
+meta.platform: windows
+meta.tags.category: media
